@@ -850,11 +850,6 @@ section { margin-bottom: var(--section-gap); }
   height: 22px;
 }
 
-.contact__link.contact__link--hugging-face svg {
-  width: 24px;
-  height: 24px;
-}
-
 .certification-list {
   margin-top: 1.25rem;
   padding-inline-start: 2rem;
