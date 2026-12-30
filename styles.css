@@ -150,6 +150,8 @@ button:focus-visible {
 
 section { margin-bottom: var(--section-gap); }
 
+#certifications { scroll-margin-top: 1rem; }
+
 .section-title {
   font-size: var(--text-lg);
   font-weight: 400;
